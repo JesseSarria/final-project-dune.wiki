@@ -1,9 +1,13 @@
 Commands to run the project
 
 In workspace/lststools/dune/build:
+
 make rebuild_cache (maybe not needed)
+
 make -j4
+
 make test_expanding_square
+
 ./dune -p Simulation -c lauv-noptilus-2
 
 In workspace/lststools/neptus:
