@@ -8,7 +8,7 @@ In workspace/lststools/dune/build:
 
 **make test_expanding_square**
 
-./dune -p Simulation -c lauv-noptilus-2
+**./dune -p Simulation -c lauv-noptilus-2**
 
 In workspace/lststools/neptus:
 
